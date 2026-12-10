@@ -1,0 +1,6 @@
+# Build outputs: they are made from the .c files, so they don't go in git
+*.exe
+*.o
+*.s
+Hello
+hello
